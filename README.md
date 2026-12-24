@@ -25,14 +25,14 @@ Version 1.3.0 replaced it with `Taxi-v4`.
 
 ```text
 src/              Source code
-results/figures/  Generated plots and GIFs
+results/          Metrics (JSON), plots and GIFs
 requirements.txt  Pinned dependencies
 ```
 
 ## Roadmap
 
 - [x] Project setup
-- [ ] Environment exploration and random baseline
+- [x] Environment exploration and random baseline
 - [ ] Q-learning agent and training loop
 - [ ] Hyperparameter comparison (at least 5 seeds per setting)
 - [ ] Learning curves
